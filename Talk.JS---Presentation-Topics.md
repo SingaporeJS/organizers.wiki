@@ -1,7 +1,6 @@
 :fire: Please edit and update. :fire:
 
 **Topics that are not yet / not recently covered**
-
 - Flux
 - Flow
 - Service Worker
@@ -13,7 +12,6 @@
 - Immutable.js
 
 **Interesting topics that have been (/recently) covered**
-
 - WebSpeech
 - Electron
 - Fetch API
@@ -25,6 +23,5 @@
 - Emscripten
 
 **Topics that have been covered multiple times**
-
 - Express and standard web stacks
 - Grunt, Gulp, and build tools

@@ -1,6 +1,6 @@
 :fire: Please edit and update. :fire:
 
-## Topics that are not yet / not recently covered
+**Topics that are not yet / not recently covered**
 
 - Flux
 - Flow

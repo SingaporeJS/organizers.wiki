@@ -1,4 +1,4 @@
-# Welcome to the SingaporeJS wiki page
+Welcome to the SingaporeJS wiki page!
 
 Please check our list of [presentation topics][topics] if you'd like to speak at talk.js
 
